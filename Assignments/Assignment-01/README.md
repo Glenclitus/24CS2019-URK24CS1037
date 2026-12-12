@@ -1,0 +1,16 @@
+# Git Collaboration Demonstration
+
+## Assignment 01 – Question 1
+
+### Scenario
+A team of five developers is working on the same project.
+
+### Objective
+To demonstrate Git branching, version control, merging and pull requests to prevent accidental code overwriting.
+## Developer 1 – Login Module
+
+Developer 1 is responsible for developing the user login module.
+
+Changes:
+- Created the login functionality.
+- Added username and password fields.
