@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Online Shopping Cart</h1>
+
+    <h2>Available Products</h2>
+
+    <h3>Laptop - ₹50000</h3>
+    <button onclick="addToCart('Laptop', 50000)">
+        Add to Cart
+    </button>
+
+    <h3>Mobile - ₹20000</h3>
+    <button onclick="addToCart('Mobile', 20000)">
+        Add to Cart
+    </button>
+
+    <h2>Shopping Cart</h2>
+
+    <ul id="cart"></ul>
+
+    <h3 id="total">Total: ₹0</h3>
+
+    <script>
+        let total = 0;
+
+        function addToCart(name, price) {
+            let item = document.createElement("li");
+
+            item.textContent = name + " - ₹" + price;
+
+            document.getElementById("cart").appendChild(item);
+
+            total = total + price;
+
+            document.getElementById("total").textContent =
+                "Total: ₹" + total;
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
