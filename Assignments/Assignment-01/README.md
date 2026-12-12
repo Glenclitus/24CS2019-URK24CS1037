@@ -4,7 +4,7 @@
 
 ### Scenario
 Developer 3: The team is developing a secure online shopping application.
-
+Developer 4: The team is building a secure e-commerce platform for customers.
 ### Objective
 To demonstrate Git branching, version control, merging and pull requests to prevent accidental code overwriting.
 ## Developer 1 – Login Module
