@@ -19,6 +19,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate website files
+        run: |
+          test -f Assignments/Assignment-02/index.html
+          test -f Assignments/Assignment-02/style.css
+          test -f Assignments/Assignment-02/script.js
+
+      - name: Check JavaScript syntax
+        run: node --check Assignments/Assignment-02/script.js
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
@@ -29,3 +43,4 @@ jobs:
 
       - name: Deploy website
         uses: actions/deploy-pages@v4
+  
