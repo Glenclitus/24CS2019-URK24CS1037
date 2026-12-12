@@ -3,6 +3,8 @@
 ## Assignment 01 – Question 1
 
 ### Scenario
+Developer 3: The team is developing a secure online shopping application.
+Developer 4: The team is building a secure e-commerce platform for customers.
 A team of five developers is working on the same project.
 
 ### Objective
