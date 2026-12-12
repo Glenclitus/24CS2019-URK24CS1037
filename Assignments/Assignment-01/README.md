@@ -14,3 +14,10 @@ Developer 1 is responsible for developing the user login module.
 Changes:
 - Created the login functionality.
 - Added username and password fields.
+## Developer 2 – Payment Module
+
+Developer 2 is responsible for developing the payment module.
+
+Changes:
+- Added payment processing functionality.
+- Added payment verification.
